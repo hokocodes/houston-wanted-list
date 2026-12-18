@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Houston Wanted List — People Wanted by Houston Police</title>
+    <meta
+      name="description"
+      content="A public list of people wanted by Houston police, taken from Crime Stoppers of Houston and the Houston Police Department cold case unit."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b2a41'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23f0b3ad' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap">
+        <p class="kicker">Public safety bulletin · Houston, Texas</p>
+        <h1>Houston Wanted List</h1>
+        <p class="lede">
+          People Houston police want to find, with their names, charges and case numbers.
+          Every entry links to the official police or Crime Stoppers notice.
+        </p>
+        <p class="updated" id="updated">Loading the list…</p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="controls" aria-label="Filter the list">
+        <div class="field">
+          <label for="q">Search by name or charge</label>
+          <input id="q" type="search" placeholder="e.g. Wilson, murder, burglary" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="charge">Charge</label>
+          <select id="charge">
+            <option value="all">All charges</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="source">Source</label>
+          <select id="source">
+            <option value="all">All sources</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option value="case">Case order</option>
+            <option value="name">Name (A–Z)</option>
+            <option value="date">Date of crime (newest)</option>
+          </select>
+        </div>
+      </section>
+
+      <p class="count" id="count" role="status"></p>
+      <ul class="grid" id="grid"></ul>
+      <p class="empty" id="empty" hidden>No person matches that search. Try a shorter word.</p>
+
+      <section class="notice">
+        <h2>Read this first</h2>
+        <div class="notice-body">
+          <p>
+            A charge is not a conviction. Everyone on this list is presumed innocent until a
+            court decides the case. Some notices are old and the person may be in custody now.
+          </p>
+          <p>
+            Do not try to find or contact anyone on this list. Send what you know to the
+            police:
+          </p>
+          <ul class="contacts">
+            <li><strong>Crime Stoppers of Houston</strong> — 713-222-TIPS (8477)</li>
+            <li><strong>Houston Police Cold Case Squad</strong> — 713-308-3618</li>
+            <li><strong>Emergency</strong> — 911</li>
+          </ul>
+          <p class="sources">
+            Sources:
+            <a href="https://crime-stoppers.org/solve-crime/wanted" rel="noopener">Crime Stoppers of Houston wanted archive</a>
+            and the
+            <a href="https://www.houstontx.gov/police/cold-cases/wanted-suspects" rel="noopener">Houston Police Department wanted suspects page</a>.
+            Photos come from those two pages. Names, charges and case numbers appear as the
+            police published them. Reward amounts come from the Crime Stoppers of Houston notices
+            and can change.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap footer">
+      <p>
+        A simple public list. The official pages above are always more current than this copy.
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
