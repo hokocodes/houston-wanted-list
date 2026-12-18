@@ -1,0 +1,11 @@
+{
+  "name": "houston-wanted-list",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public list of people wanted by Houston police, built from Crime Stoppers of Houston and HPD pages.",
+  "type": "module",
+  "scripts": {
+    "data": "node scripts/fetch-data.mjs",
+    "start": "node scripts/serve.mjs"
+  }
+}
